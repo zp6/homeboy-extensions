@@ -2,6 +2,11 @@
 
 All notable changes to the **swift** extension will be documented in this file.
 
+## [2.6.0] - 2026-04-27
+
+### Added
+- declare drift selection config
+
 ## [2.5.1] - 2026-04-27
 
 ### Fixed
