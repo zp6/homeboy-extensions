@@ -2,6 +2,11 @@
 
 All notable changes to the **rust** extension will be documented in this file.
 
+## [1.17.0] - 2026-05-12
+
+### Added
+- declare structured sidecar capabilities
+
 ## [1.16.1] - 2026-05-08
 
 ### Fixed
